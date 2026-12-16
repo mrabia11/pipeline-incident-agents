@@ -1,0 +1,78 @@
+[
+  {
+    "rapor_no": "NTSB/PAR-12/01",
+    "baslik": "Enbridge Line 6B ham petrol hattı yırtılması",
+    "yer": "Marshall, Michigan, ABD",
+    "tarih": "2010-07-25",
+    "operator": "Enbridge Inc.",
+    "sistem_tipi": "Tehlikeli sıvı iletim hattı",
+    "madde": "Ham petrol",
+    "boru": "30 inç çelik, polietilen bant kaplama",
+    "olum": 0,
+    "yarali": 0,
+    "etki": "843.444 galon ham petrol sızdı; ~320 kişi maruziyet belirtisi bildirdi; temizlik maliyeti 767 milyon $ üzeri",
+    "hasar_mekanizmasi": "Ayrışmış (disbonded) PE bant kaplama altında dış korozyon + gerilmeli korozyon çatlakları; korozyon yorulmasıyla birleşip büyüdü",
+    "kok_neden_kategorisi": ["Korozyon ve çatlak", "Bütünlük yönetimi zaafı", "Kontrol merkezi hatası", "Organizasyonel"],
+    "olasi_neden_ozeti": "Kaplama altında büyüyen korozyon yorulması çatlakları; kontrol merkezi yırtılmayı 17 saatten uzun süre fark etmedi ve hattı iki kez yeniden başlattı (toplam sızıntının %81'i bu sırada pompalandı).",
+    "denetim_bulgulari": "2005 ILI verisinde 9,3–51,6 inç uzunluğunda 6 çatlak benzeri kusur tespit edilmiş ama onarılmamıştı. Tek bir ILI teknolojisine güvenildi; araç toleransı ve çatlak–korozyon etkileşimi hesaba katılmadı.",
+    "tespit_gecikmesi_saat": 17,
+    "dersler": [
+      "ILI verisi tek başına yetmez: araç belirsizliği ve çatlak–korozyon etkileşimi değerlendirmeye katılmalı",
+      "Bilinen çatlak benzeri kusurlar için kazı/onarım kriterleri muhafazakâr olmalı",
+      "Kontrol merkezinde 10 dakika belirsizlik = kapatma kuralı kültürel olarak uygulanmalı",
+      "Acil müdahale planı en kötü senaryo hacmine göre kaynaklandırılmalı",
+      "Güvenlik Yönetim Sistemi (SMS) önerildi"
+    ],
+    "kaynak_dosya": "PAR1201.pdf"
+  },
+  {
+    "rapor_no": "NTSB/PIR-22/01",
+    "baslik": "Enbridge Line 10 doğalgaz iletim hattı yırtılması",
+    "yer": "Hillsboro, Kentucky, ABD",
+    "tarih": "2020-05-04",
+    "operator": "Enbridge Inc. (Texas Eastern Transmission)",
+    "sistem_tipi": "Doğalgaz iletim hattı",
+    "madde": "Doğalgaz",
+    "boru": "30 inç çelik, 1952 yapımı; çevresel kaynak (girth weld)",
+    "olum": 0,
+    "yarali": 0,
+    "etki": "Yangın; mülk hasarı ve acil müdahale maliyeti 11,7 milyon $",
+    "hasar_mekanizmasi": "Aktif heyelan bölgesinde zemin hareketi; çevresel kaynakta eksik nüfuziyet / kök ergimesi eksikliği kusurları; gerinim talebi kapasiteyi aştı",
+    "kok_neden_kategorisi": ["Doğal kuvvet (jeolojik tehlike)", "Kaynak kusuru", "Risk analizi zaafı"],
+    "olasi_neden_ozeti": "Operatörün aktif heyelan analizi; boru kusurları, heyelan hareketi ve borunun tepkisiyle ilgili belirsizlikleri tam olarak hesaba katmadı.",
+    "denetim_bulgulari": "2018 ILI ~4,2 ft, 2019 ILI ~5,2 ft boru hareketi gösterdi; 2018'de jeolojik tehlike olarak işaretlendi. Operatör gerinim talebini %0,6 tahmin etti; kaza sonrası analiz %1,8 (2018) ve %3,0 (2020) buldu. Kapasite %1,3–2 idi.",
+    "tespit_gecikmesi_saat": null,
+    "dersler": [
+      "ILI'deki boru hareketi verisi doğrudan gerinim izleme ve eylem eşiğine bağlanmalı",
+      "Gerinim analizlerinde kaynak kusurları ve heyelan ivmelenmesi için belirsizlik payı bırakılmalı",
+      "Yoğun yağış dönemlerinde jeolojik tehlike noktaları sık izlenmeli",
+      "Planlanan azaltma işleri (drenaj, gerilim giderme) ertelenmemeli"
+    ],
+    "kaynak_dosya": "PIR2201.pdf"
+  },
+  {
+    "rapor_no": "NTSB/PIR-26/02",
+    "baslik": "Doğalgaz kaynaklı ev patlaması ve ölüm",
+    "yer": "South Jordan, Utah, ABD",
+    "tarih": "2024-11-06",
+    "operator": "Enbridge Gas Utah",
+    "sistem_tipi": "Doğalgaz dağıtım hattı",
+    "madde": "Doğalgaz",
+    "boru": "4 inç Aldyl A polietilen ana hat, 1976 yapımı, ~45 psig (MAOP 60 psig)",
+    "olum": 1,
+    "yarali": 0,
+    "etki": "Bir ev yıkıldı, komşu evler hasar gördü; mülk hasarı 1.030.443 $",
+    "hasar_mekanizmasi": "Kaya baskısı (rock impingement) kaynaklı, iç yüzeyden başlayan yavaş çatlak büyümesi; ani duvar delinmesi. Gaz toprakta ~150 ft ilerledi, koku maddesi toprakta tükendi.",
+    "kok_neden_kategorisi": ["Malzeme/eski boru (Aldyl A)", "Dış etki (kaya baskısı)", "Yetersiz koruma önlemleri"],
+    "olasi_neden_ozeti": "1976 yapımı Aldyl A ana hatta kaya baskısından oluşan duvar boyu çatlak; gaz eve sızıp kombi/kalorifer tarafından tutuşturuldu. Koruma önlemleri yetersizdi.",
+    "denetim_bulgulari": "Son kaçak taraması Nisan 2022'deydi (5 yılda bir zorunlu). Çatlak çok hızlı ilerlediği için periyodik tarama yakalayamadı. Kaçağın bulunması patlamadan sonra 21 saatten uzun sürdü.",
+    "tespit_gecikmesi_saat": 21,
+    "dersler": [
+      "1983 öncesi Aldyl A borular için hedefli yenileme önceliklendirilmeli",
+      "Koku maddesi toprakta tükenebilir; evlere doğalgaz alarmı önerilir (NTSB P-25-05)",
+      "Kaçak aramada bölgedeki tüm gaz varlıkları paralel taranmalı",
+      "Mobil gelişmiş kaçak tespit sistemleriyle tarama sıklığı artırılabilir"
+    ],
+    "kaynak_dosya": "PIR2602.pdf"
+  }
+]
